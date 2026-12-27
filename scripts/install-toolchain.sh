@@ -69,7 +69,7 @@ is_link_or_junction() {
   return 1
 }
 
-TOP_DIRS=(abi ui audio color timeline noise math materials motion)
+TOP_DIRS=(abi gpu ui audio color timeline noise math materials motion)
 MEMBERS="$(grep -Eo '"pkg/[a-z0-9_/]+"' "$ROOT/workspace.blood" | tr -d '"')"
 has_packages() {
   local member header

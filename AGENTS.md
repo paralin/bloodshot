@@ -51,7 +51,7 @@ Layout: the engine (`src/` minus `src/examples/`), native platform hosts (`src/m
   `src/package.blood` includes `src/examples/**/*.blood` (covering empty groups and multi-file
   subfolders without manifest edits); a new top-level group joins `EXAMPLE_GROUPS` in `scripts/bloodshot`.
 - **Pure frames.** No wall clock, unseeded randomness, or cross-frame state in `draw`.
-- **`pkg/` is read-only.** Its 15 packages match `scripts/BLOOD_SHA`. Make library changes
+- **`pkg/` is read-only.** Its 16 packages match `scripts/BLOOD_SHA`. Make library changes
   upstream. Reserve `./scripts/bloodshot sync` for a matching Blood checkout: it replaces
   the packages and resets the stores.
 

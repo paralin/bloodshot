@@ -32,7 +32,7 @@ and caches them under `.toolchain/blood-0.0.23-<sha9>/`, where `<sha9>` is `$(cu
 The installer uses `curl` over HTTPS and falls back to `gh` if needed. Private mirrors
 can set `BLOODSHOT_TOOLCHAIN_REPO=owner/repo` and authenticate with `gh auth login` or `GH_TOKEN`.
 
-- **Packages.** If `pkg/` is absent, setup copies the 15 workspace packages
+- **Packages.** If `pkg/` is absent, setup copies the 16 workspace packages
   from the bundle. Native sources also include
   headers from `pkg/ui/`. Treat the copy as read-only. Setup checks existing packages
   for manifests and native headers, leaves them in place and rejects symlinks to package
@@ -140,8 +140,8 @@ Bash), which installs `.toolchain/` via `install-toolchain.sh` and then chains
 
 - Official `blood-0.0.23-windows-x86_64.zip` (`bin\blood.exe` and
   `share\blood\std-store`),
-- The pinned `pkg/` snapshot at [scripts/BLOOD_SHA](../scripts/BLOOD_SHA) (all 9
-  top-level directories and 15 `package.blood` members, copied as real files
+- The pinned `pkg/` snapshot at [scripts/BLOOD_SHA](../scripts/BLOOD_SHA) (all 10
+  top-level directories and 16 `package.blood` members, copied as real files
   with no junctions or symlinks),
 - `wgpu-native` `v29.0.1.1` (MSVC x64 release),
 - `FFmpeg-Builds` `8.1.3` shared development build, regenerating short-format
